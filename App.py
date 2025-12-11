@@ -16,7 +16,7 @@ minst_files={
 train_imgs=np.frombuffer(download_mnist(URL+minst_files["train_imgs"]),dtype=np.uint8,offset=16).reshape(-1,28,28)
 train_labels=np.frombuffer(download_mnist(URL+minst_files["train_labels"]),dtype=np.uint8,offset=8)
 test_imgs=np.frombuffer(download_mnist(URL+minst_files["test_imgs"]),dtype=np.uint8,offset=16).reshape(-1,28,28)
-test_labels=np.frombuffer(download_mnist(URL+minst_files["test_imgs"]),dtype=np.uint8,offset=8)
+test_labels=np.frombuffer(download_mnist(URL+minst_files["test_labels"]),dtype=np.uint8,offset=8)
 
 train_imgs=train_imgs/255.0
 test_imgs=test_imgs/255.0
